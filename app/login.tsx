@@ -28,7 +28,7 @@ export default function LoginScreen() {
         <Text style={styles.subtitle}>Sign in to continue</Text>
 
         {/* Forgot Password */}
-        <TouchableOpacity onPress={() => router.push("/forgotpassword")}>
+        <TouchableOpacity onPress={() => router.push("/forgot")}>
           <Text style={styles.forgotText}>Forgot Password?</Text>
         </TouchableOpacity>
 
@@ -89,13 +89,13 @@ const styles = StyleSheet.create({
     textAlign: "center",
     color: "#777",
     marginTop: 5,
+    marginBottom: 10,
   },
 
   forgotText: {
     textAlign: "center",
     color: "#007BFF",
     fontSize: 14,
-    marginTop: 8,
     marginBottom: 25,
     fontWeight: "600",
   },
